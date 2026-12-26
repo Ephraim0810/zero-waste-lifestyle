@@ -1,0 +1,394 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff5f5dd;
+    color: #333;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+
+h1 {
+    font-size: 2.5rem;
+    color: #1b5e20;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 1.6rem;
+    color: #388e3c;
+    margin-bottom: 10px;
+}
+
+section {
+    margin-bottom: 60px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+p {
+    margin-bottom: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#wastestats h1 {
+    text-align: center;
+}
+
+
+#wastestats h2 {
+    text-align: center;
+}
+
+
+#wastestats h3 {
+    text-align: center;
+}
+
+strong {
+    display: block;
+    font-weight: bold;
+    color: #33691e;
+    margin-top: 15px;
+}
+
+
+.navbar {
+    background: linear-gradient(135deg, #1b5e20, #2e7d32);
+    padding: 1.5rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+    margin-bottom: 2rem;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    position: relative;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.navbar li a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #c8e6c9;
+    transition: width 0.3s ease;
+}
+
+.navbar li a:hover {
+    color: #c8e6c9;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    transform: translateY(-2px);
+}
+
+.navbar li a:hover::after {
+    width: 100%;
+}
+
+.navbar li {
+    position: relative;
+}
+
+
+#wasteprinciple {
+    background-color: #e8f5e9;
+}
+
+#wasteprinciple table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+}
+
+#wasteprinciple th, 
+#wasteprinciple td {
+    text-align: center;
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+#wasteprinciple th {
+    background-color: #c8e6c9;
+}
+
+#wasteprinciple img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+#wastestats {
+    background-color: #fffde7;
+}
+
+#wastestats ul {
+    list-style: none;
+    padding: 0;
+}
+
+#wastestats li {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+#wastestats img {
+    width: 700px;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+#communities {
+    background-color: #e3f2fd;
+}
+
+#communities div {
+    margin-bottom: 30px;
+}
+
+#communities img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+    margin-top: 10px;
+}
+
+#kamikatsuflex {
+    display: flex;
+    gap: 20px;
+    justify-content: center; 
+    align-items: center;    
+}
+
+.kamikatsu {
+    display: flex;
+    gap: 20px; 
+    justify-content: center; 
+    align-items: center; 
+}
+
+.kamikatsuflex img {
+    max-width: 100%;
+    height: auto;
+}
+
+#communities figcaption {
+    font-style: italic;
+    color: #555;
+    font-size: 0.95rem;
+    margin-top: 5px;
+}
+
+#title {
+    text-align: center;
+}
+
+
+#about-me {
+    background-color: rgb(228, 216, 210);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#about-me img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    max-width: 100%;
+    height: 300px;
+}
+
+#about-me p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    text-align: justify;
+}
+
+
+#green-hacks {
+    background-color: rgb(198, 204, 187);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#green-hacks h2 {
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 20px;
+}
+
+#green-hacks ul {
+    padding: 0;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+#green-hacks li {
+    background-color: #f5f5f5;
+    border-left: 4px solid #2e7d32;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    font-size: 1.05rem;
+    color: #333;
+}
+
+
+#goals {
+    background-color: #e8f5e9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 50px;
+}
+
+#goals h1 {
+    text-align: center;
+    color: #1b5e20;
+    margin-bottom: 20px;
+}
+
+#goals table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+}
+
+#goals th, 
+#goals td {
+    text-align: left;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+#goals th {
+    background-color: #c8e6c9;
+    color: #2e7d32;
+}
+
+
+.project-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    margin-top: 20px;
+}
+
+.project-table th,
+.project-table td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.project-table td image {
+    width: auto;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.project-table th {
+    background-color: #c8e6c9;
+}
+
+
+#personal-experience {
+    background-color: #f5efe8;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#personal-experience img {
+    width: auto;
+    height: 10px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    max-width: 100%;
+    height: 300px;
+}
+
+
+#challenges h2 {
+    color: #f57f17;
+    margin-bottom: 15px;
+}
+
+#challenges p {
+    background: white;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid #ff9800;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+#challenges strong {
+    color: #33691e;
+}
+
+
+img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    filter: brightness(1.05) contrast(1.05);
+}body{margin:0;background:#f6f7ec;color:#183e31;font:17px/1.6 system-ui}
+main{max-width:980px;padding:0 5vw 5vw;margin:auto}
+section{height:auto!important;overflow:auto;padding:24px 0}
+.navbar{position:static;padding:12px 0;background:#153f33}
+.navbar ul{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;padding:0;margin:0}
+.navbar a{font-size:15px;color:white}
+h1{font:700 clamp(32px,5vw,58px)/1.08 system-ui;letter-spacing:-.04em}
+h2,h3{font-family:system-ui}
+p,li{max-width:70ch}
+#wasteprinciple table{min-width:660px}
+#wasteprinciple th{background:#184535;color:#fff;padding:14px}
+#wasteprinciple td{padding:12px;vertical-align:top;background:#e4ecdd}
+@media(max-width:680px){#wasteprinciple table{min-width:0}#wasteprinciple tr{display:grid;gap:5px}#wasteprinciple thead{display:none}#wasteprinciple td:before{font-weight:bold;display:block}#wasteprinciple td:nth-child(1):before{content:"Refuse"}#wasteprinciple td:nth-child(2):before{content:"Reduce"}#wasteprinciple td:nth-child(3):before{content:"Reuse"}#wasteprinciple td:nth-child(4):before{content:"Recycle"}#wasteprinciple td:nth-child(5):before{content:"Rot"}}
